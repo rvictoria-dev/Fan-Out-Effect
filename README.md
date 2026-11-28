@@ -51,10 +51,12 @@ https://github.com/user-attachments/assets/4d1b75fa-7235-4eff-b1ca-cbaa895c2e7c
 
 ### 🖿 Project structure
 
+```
 fan-out-effect/
 ├── index.html
 ├── style.css
 └── README.md
+```
 
 ---
 
